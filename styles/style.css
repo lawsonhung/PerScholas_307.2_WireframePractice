@@ -1,0 +1,4 @@
+/* External style sheets have the lowest precedence */ 
+body {
+    background-color: rgba(0, 128, 0, 0.505);
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Creating a Navigation Bar</title>
+  <link rel="stylesheet" href="../styles/navbar.css">
+</head>
+
+<body>
+  <ul>
+    <li><a class="active" href="#home">Home</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#newPage">New Page</a></li>
+    <li style="float: right"><a href="#loginPage">Login</a></li>
+    <li style="float: right"><a href="#account"><img src="../images/accountIcon.png" alt="account icon"></a></li>
+  </ul>
+
+  <form>
+    <label>User Name
+      <input type="text" id="UserName" required />
+    </label>
+    <br />
+    <label>Password
+      <input type="password" name="password" id="password" />
+    </label>
+    <fieldset>
+      <legend>Checkboxes</legend>
+      <label for="checkbox">Checkbox1
+        <input type="checkbox" name="checkbox" id="checkbox" />
+      </label>
+      <label for="checkbox2">Checkbox2
+        <input type="checkbox" name="checkbox2" id="checkbox2" />
+      </label>
+      <label for="checkbox3">Checkbox3
+        <input type="checkbox" name="checkbox3" id="checkbox3" />
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>Radio Buttons</legend>
+      <label>Radio1 <input type="radio" name="radio" id="radio1" /> </label><br />
+      <label>Radio2 <input type="radio" name="radio" id="radio2" /> </label><br />
+      <label>Radio3
+        <input type="radio" name="radio" id="radio3" />
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>Radio Buttons</legend>
+      <label>Radio1 <input type="radio" name="radio1" id="radio1" /> </label><br />
+      <label>Radio2 <input type="radio" name="radio1" id="radio2" /> </label><br />
+      <label>Radio3
+        <input type="radio" name="radio1" id="radio3" />
+      </label>
+    </fieldset>
+
+    <label>Choose a car:</label>
+    <select name="cars">
+      <option value="volvo">Volvo</option>
+      <option value="saab" selected>Saab</option>
+      <option value="fiat">Fiat</option>
+      <option value="audi">Audi</option>
+    </select>
+    <br />
+    <input type="submit" value="Submit" />
+  </form>
+</body>
+
+</html>
